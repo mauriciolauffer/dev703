@@ -6,7 +6,7 @@
 		"express": "4.12.3",
 		"sap-hdbext": "2.0.4",
 		"sap-xssec": "0.5.4",
-		"passport": "0.3.2",
+		"passport": "0.6.0",
 		"async": "latest",
 		"ws": "latest",
 		"sap-textbundle": "latest",
